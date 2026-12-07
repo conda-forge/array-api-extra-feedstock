@@ -1,5 +1,5 @@
 context:
-  version: "0.11.5"
+  version: "0.12.0"
   python_min: '3.11'
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/array-api-extra/array_api_extra-${{ version }}.tar.gz
-  sha256: 1f0de7dde3326a7157a63ddbcfab7409b38248f0685e5a0670bd9044a54fcac0
+  sha256: 30b720e704c8fc49db40a2e0511af4be6aaae7b9e616c4d67da39e358c22e617
 
 build:
   number: 0
